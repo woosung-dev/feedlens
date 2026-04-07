@@ -1,0 +1,8 @@
+.ai/
+.claude/
+.agents/
+__pycache__/
+*.pyc
+backend/.venv/
+backend/.env
+backend/.pytest_cache/
