@@ -20,7 +20,7 @@ class Settings(BaseSettings):
     clerk_secret_key: SecretStr
 
     # AI
-    anthropic_api_key: SecretStr
+    gemini_api_key: SecretStr
     openai_api_key: SecretStr | None = None
 
     # Redis (arq 백그라운드 잡)
